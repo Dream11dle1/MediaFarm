@@ -1,0 +1,23 @@
+# Platform-specific configuration
+# All tokens/secrets must be set via environment variables
+
+youtube:
+  enabled: true
+  category_id: "22"  # People & Blogs
+  privacy_status: "public"
+  made_for_kids: false
+  # Env vars: YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN
+
+instagram:
+  enabled: true
+  api_version: "v18.0"
+  # Env vars: INSTAGRAM_ACCESS_TOKEN, INSTAGRAM_USER_ID
+
+tiktok:
+  enabled: true
+  privacy_level: "PUBLIC_TO_EVERYONE"
+  disable_duet: false
+  disable_stitch: false
+  disable_comment: false
+  video_cover_timestamp_ms: 1000
+  # Env vars: TIKTOK_ACCESS_TOKEN

@@ -1,0 +1,42 @@
+# === Content Farm Pipeline Settings ===
+
+project_name: "ContentFarm"
+language: "ru"  # "ru" | "en"
+niche: "space_facts"
+audience_description: "Young adults 18-35 interested in science and space"
+narration_style: "documentary"  # "documentary" | "storytelling" | "listicle" | "shocking_fact" | "motivational"
+target_duration: 45  # seconds (30-60)
+videos_per_run: 3
+schedule_cron: "0 */6 * * *"
+
+# === Moderation ===
+moderation_enabled: false
+moderation_telegram_chat_id: ""
+
+# === Visual ===
+visual_mode: "stock"  # "ai_video" | "stock"
+subtitle_style: "tiktok"  # "word_by_word" | "karaoke" | "tiktok"
+background_music_dir: "./assets/music/"
+background_music_volume: 0.12
+
+# === Publishing ===
+platforms:
+  - youtube
+  - instagram
+  - tiktok
+
+# === Budget ===
+budget:
+  daily_limit_usd: 20.0
+  alert_threshold_pct: 80
+
+# === Database ===
+database:
+  path: "./data/content_farm.db"
+
+# === Logging ===
+logging:
+  level: "INFO"
+  file: "./logs/pipeline.log"
+  max_size_mb: 50
+  backup_count: 5

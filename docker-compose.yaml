@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  content-farm:
+    build: .
+    env_file: .env
+    volumes:
+      - ./output:/app/output
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./assets:/app/assets
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    restart: unless-stopped

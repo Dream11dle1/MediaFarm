@@ -1,0 +1,22 @@
+voices:
+  russian_male_deep:
+    voice_id: "placeholder_ru_voice_id"
+    model_id: "eleven_multilingual_v2"
+    settings:
+      stability: 0.5
+      similarity_boost: 0.8
+      style: 0.2
+      use_speaker_boost: true
+
+  english_dramatic:
+    voice_id: "placeholder_en_voice_id"
+    model_id: "eleven_turbo_v2_5"
+    settings:
+      stability: 0.4
+      similarity_boost: 0.75
+      style: 0.5
+      use_speaker_boost: true
+
+default_voice_by_language:
+  ru: russian_male_deep
+  en: english_dramatic
